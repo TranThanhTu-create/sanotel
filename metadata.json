@@ -1,0 +1,6 @@
+{
+  "name": "Sanotel Interior Pricing AI",
+  "description": "AI-powered interior design and pricing tool based on Sanotel Vietnam standards. Upload photos or describe your room for instant quotes.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["photo_analysis", "pricing_engine"]
+}
